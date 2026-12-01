@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Proximo updates</title>
+    <link>https://updates.proximodj.com/appcast.xml</link>
+    <language>en</language>
+    <item>
+      <title>Proximo 1.13.0</title>
+      <pubDate>Tue, 01 Dec 2026 15:33:19 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Proximo now updates itself: new versions download quietly and install when you quit Proximo, or right away with Restart to update.</p><p>Turn it off any time in Settings, About, Update automatically.</p>]]></description>
+      <enclosure url="https://updates.proximodj.com/Proximo-1.13.0.zip" type="application/octet-stream" sparkle:edSignature="7q21Zzv8/X9xhK867XqWRD55cLOq/pf1nbhHnaCdWUIh8oBXp1kdIB5EfCpg/hNTCrQuGW0UqqOD8sKI+5VyAg==" length="4981055"/>
+    </item>
+  </channel>
+</rss>
